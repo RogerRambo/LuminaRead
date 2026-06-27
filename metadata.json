@@ -1,0 +1,6 @@
+{
+  "name": "Book Summary and Reading Tracker",
+  "description": "An AI-powered application that generates customizable book summaries, highlights key takeaways, tracks reading progress, and saves favorite quotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
